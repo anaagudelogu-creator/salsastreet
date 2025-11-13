@@ -1,0 +1,186 @@
+/* ======  BÁSICO ====== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #fff;
+    background-color: #000; /* fallback */
+    line-height: 1.6;
+}
+
+/* ====== MENÚ SUPERIOR ====== */
+header {
+    background: rgb(201, 57, 57); /* rojo vibrante */
+    padding: 30px 0;
+    position: sticky;
+    top: 0px;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 105px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ffcc00; /* amarillo como el botón */
+}
+
+/* ====== FONDO TRANSPARENTE ====== */
+
+/* Página de Inicio */
+body.inicio {
+    background: url("Imagenes Ciberlenguaje/2e4d36ad7345efe5e025303fa43e95de.jpg") 
+    no-repeat center center fixed;
+    background-size: cover;
+    position: relative;
+}
+
+body.inicio::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(201, 61, 61, 0.795); /* overlay oscuro */
+    z-index: -1;
+}
+
+/* Página de Entradas */
+body.entradas {
+    background: url("Imagenes Ciberlenguaje/2e4d36ad7345efe5e025303fa43e95de.jpg") 
+                no-repeat center center fixed;
+    background-size: cover;
+    position: relative;
+}
+
+body.entradas::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(0,0,0,0.6); /* overlay oscuro */
+    z-index: -1;
+}
+
+/* ====== HERO ====== */
+.hero {
+    border-radius: 0;
+    position: relative;
+    padding: 220px 950px;
+    top: -15px;
+    left:0px;
+    right:0px;
+  color: #ffffff;
+  background-color: rgb(8, 62, 116); /* azul con transparencia */
+  
+
+}
+
+.hero h1 {
+    
+    position: absolute;
+    top: 5px;
+    left: 30px;   /* ahora a la izquierda */
+    font-size: 3rem;
+    font-weight: bold;
+    color: #ffffff; /* color principal */
+}
+
+.hero h1 span {
+    position: absolute;
+    top: 40px;
+    color: #ffcc00; /* parte del título en amarillo */
+}
+
+.hero img {
+    max-width: 700px;
+    margin-bottom: 20px;
+    position: absolute;
+    top: 10px;
+    right: 25px;
+}
+
+.hero h2 {
+    position:absolute;
+    top: 130px;
+    left: 30px;
+    color:#fff;
+}
+
+.hero h3 {
+    position:absolute;
+    top: 160px;
+    left: 30px;
+    color: #ffcc00;
+}
+
+.hero p {
+    text-align: left;
+    color: #fff;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.hero button {
+    position:absolute;
+    right: -310px;
+    top: 220px;
+    padding: 12px 25px;
+    background: #ffcc00;
+    border: none;
+    border-radius: 15px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.hero button:hover {
+    background: #ffd633;
+}
+
+/* ====== ARTISTAS ====== */
+.artistas {
+    padding: 40px 20px;
+    background: none;
+    color: rgb(6, 54, 102);
+}
+
+.artistas h2 {
+    color: rgb(6, 54, 102);
+    text-align: left;
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+.grid-artistas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    text-align: center;
+}
+
+.grid-artistas img {
+    width: 100%;
+    border-radius: 8px;
+    border: 3px solid rgb(8, 62, 116);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+}
+
+.grid-artistas p {
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+

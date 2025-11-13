@@ -1,0 +1,183 @@
+body {
+    height: 100%;   /* asegura que el body ocupe toda la pantalla */
+    margin: 0;      /* elimina márgenes por defecto */
+  }
+  
+  body.entradas {
+    background: url("C:/Página Web Ana/Imagenes Ciberlenguaje/2e4d36ad7345efe5e025303fa43e95de.jpg")
+                no-repeat center center fixed;
+    background-size: cover;   /* hace que la imagen se escale para cubrir toda la pantalla */
+    font-family: Arial, Helvetica, sans-serif;
+    color: #fff;
+    line-height: 1.6;
+  }
+  
+  
+  /* ====== MENÚ SUPERIOR ====== */
+  header {
+    background: rgb(201, 57, 57); /* rojo vibrante */
+    padding: 30px 0;
+    position: sticky;
+    top: 0px;
+    z-index: 1000;
+  }
+  
+  nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 105px;
+  }
+  
+  nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+  }
+  
+  nav a:hover {
+    color: #ffcc00; /* amarillo */
+  }
+  
+  /* ====== CONTENIDO PRINCIPAL ====== */
+  main {
+    background-color: rgba(201, 61, 61, 0.795); /* overlay oscuro */
+    background-size: cover;
+    position: relative;
+    padding: 40px 20px;
+  }
+  
+  /* Rectángulo de info de entradas */
+  .entradas-info {
+    background-color: transparent;
+    color: #ffffff;
+    padding: 40px 20px;
+    margin-top: 40px;
+  }
+  
+  .entradas-info h1 {
+    color: #ffffff;
+    margin-bottom: 10px;
+  }
+  
+  .entradas-info p {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #ffffff;
+  }
+  
+  /* Cuadros de precios */
+  .entradas-precios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 40px;
+    margin-bottom: 35px;
+  }
+  
+  .entrada {
+    background: rgb(6, 54, 102);
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.63);
+  }
+  
+  .entrada h3 {
+    color: #ffffff;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+  }
+  
+  .entrada p {
+    font-size: 1.2rem;
+    font-weight: bold;
+  }
+  
+  /* ====== RECTÁNGULO BLANCO INFERIOR ====== */
+  .entradas-extra {
+    position:absolute;
+    right:0px;
+    left:0px;
+    background: #fff;
+    color: #000;
+    padding: 50px 20px;
+    margin-top: 40px;
+  
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* izquierda redes, derecha galería */
+    gap: 40px;
+  }
+  
+  /* Galería: dos filas de dos imágenes, alineadas a la derecha */
+  .entradas-extra .galeria {
+    display: grid;
+    grid-template-columns: repeat(2, 280px);
+    grid-template-rows: repeat(2, auto);
+    gap: 30px;
+    justify-content: end;
+  }
+
+  .entradas-extra h2{
+    color: rgb(6, 54, 102);
+    position:relative;
+    top: 10px;
+    left: 1450px;
+  }
+  
+  .entradas-extra .galeria img {
+    position:relative;
+    top: 150px;
+    width: 280px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease;
+  }
+  
+  .entradas-extra .galeria img:hover {
+    transform: scale(1.05);
+  }
+  
+  .entradas-extra .redes {
+    position:relative;
+    top: -150px;
+    right:950px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-self: start;   /* pega el bloque al borde izquierdo de su celda */
+    align-self: start; 
+  
+}
+  
+  
+  .entradas-extra .redes div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .entradas-extra .redes img {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .entradas-extra .redes span {
+    font-size: 1rem;
+    font-weight: bold;
+    color: rgb(6, 54, 102);
+  }
+  
+  /* Logos centrados abajo */
+  .entradas-extra .logos {
+    grid-column: 1 / -1; /* ocupa todo el ancho */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 40px;
+  }
+  
+  .entradas-extra .logos img {
+    max-height: 60px;
+    width: auto;
+  }
